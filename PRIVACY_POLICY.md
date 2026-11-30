@@ -45,3 +45,4 @@ We may occasionally update this Privacy Policy. Any updates will be reflected by
 ### 6. Contact Us
 If you have any questions or feedback regarding this Privacy Policy, you can reach out via GitHub:
 - **Repository:** [https://github.com/initeshjain/Lumina.apk](https://github.com/initeshjain/Lumina.apk)
+Developer email: jay@noobgeek.in
